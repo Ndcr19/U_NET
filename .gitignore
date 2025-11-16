@@ -1,0 +1,31 @@
+# Ignorar PNG generados y cualquier imagen visualizable
+MRIs/Imagenes_Visualizables/
+MRIsPruebas/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+
+# NO ignorar npy (porque los necesitas)
+# OJO: quitamos la regla "*.npy"
+
+# NO ignorar modelos .pth (los necesitas)
+# OJO: quitamos la regla "*.pth" también
+
+# Entorno virtual
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Configuración de IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
